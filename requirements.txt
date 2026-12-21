@@ -1,0 +1,19 @@
+# HiDraft TP2 / Ascend A3 / Linux, Python 3.12 recommended.
+# Reconstructed runtime requirements, not a freeze of the original container.
+# Use the image's matching CANN, torch and torch-npu. Do not install CUDA torch.
+# python -m venv --system-site-packages .venv
+# source .venv/bin/activate
+# python -m pip install -r requirements.txt
+--index-url https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple
+
+# Vendored Z Lab DFlash2 model, Qwen3.5 hybrid cache and chat templates
+transformers==5.25.0
+Jinja2==3.1.6
+safetensors
+tokenizers
+
+# MRCR parquet input and tensor/array conversion
+numpy
+pyarrow
+
+# GSM8K uses local JSONL. No datasets, vLLM or separate dflash install needed.
